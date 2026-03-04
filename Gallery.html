@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery – Loving Homes Dog Hotel</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- خلفية فيديو -->
+    <style>
+        .gallery-hero {
+            position: relative;
+            width: 100%;
+            height: 55vh;
+            overflow: hidden;
+        }
+
+        .gallery-hero video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(60%);
+        }
+
+        .gallery-hero .text {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: center;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* GRID gallery */
+        .gallery-section {
+            padding: 70px 6%;
+            background: #fafafa;
+        }
+
+        .gallery-title {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .gallery-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            transition: 0.4s ease-in-out;
+        }
+
+        .gallery-card:hover img {
+            transform: scale(1.08);
+            filter: brightness(75%);
+        }
+
+        .gallery-card .caption {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            padding: 12px;
+            text-align: center;
+            background: rgba(0,0,0,0.45);
+            color: #fff;
+            font-size: 17px;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Loving Homes</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="packages.html">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="Contact.html">Contact</a>
+        <a href="booking.html">Booking</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button id="langBtn" class="btn-lang">AR</button>
+        <button class="btn-gold">Book Now</button>
+    </div>
+</header>
+
+<!-- HERO (فيديو الخلفية) -->
+<section class="gallery-hero">
+    <video autoplay muted loop>
+        <source src=".mp4" type="video/mp4" />
+    </video>
+
+    <div class="text">
+        <h1>Our Lovely Moments</h1>
+        <p>Happy Dogs • Beautiful Memories • Loving Homes</p>
+    </div>
+</section>
+
+<!-- GALLERY GRID -->
+<section class="gallery-section">
+    <h2 class="gallery-title">Explore Our Gallery</h2>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-card">
+            <img src="img/gallery1.jpg" alt="">
+            <div class="caption">Outdoor Play Area</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery2.jpg" alt="">
+            <div class="caption">Luxury Private Rooms</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery3.jpg" alt="">
+            <div class="caption">Grooming & Spa</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery4.jpg" alt="">
+            <div class="caption">Training Sessions</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery5.jpg" alt="">
+            <div class="caption">Happy Guests</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery6.jpg" alt="">
+            <div class="caption">Forest Walks</div>
+        </div>
+
+        <!-- NEW CARDS ADDED -->
+        <div class="gallery-card">
+            <img src="img/gallery7.jpg" alt="">
+            <div class="caption">Playtime Fun</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery8.jpg" alt="">
+            <div class="caption">Evening Walks</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery9.jpg" alt="">
+            <div class="caption">Spa Bath Moments</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery10.jpg" alt="">
+            <div class="caption">Training Area</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery11.jpg" alt="">
+            <div class="caption">Friends at the Hotel</div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="img/gallery12.jpg" alt="">
+            <div class="caption">Relaxing Suites</div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
